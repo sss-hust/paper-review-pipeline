@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Dense Retrieval for Open-Domain Question Answering",
+    "year": 2020,
+    "abstract": "We study open-domain question answering with dense retrieval instead of sparse lexical matching. We propose a dual-encoder retriever trained on question-passage pairs. Experiments on Natural Questions and TriviaQA show strong gains in recall and exact match over sparse baselines.",
+    "authors": ["Demo Author A", "Demo Author B"],
+    "venue": "DemoConf",
+    "citation_count": 3200,
+    "paper_type": "method"
+  },
+  {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "year": 2020,
+    "abstract": "This work studies knowledge-intensive generation where parametric memory is not sufficient. We introduce a retrieval-augmented generator that conditions generation on retrieved passages. Results on open-domain QA and fact verification benchmarks show improved factuality and task performance.",
+    "authors": ["Demo Author C"],
+    "venue": "DemoConf",
+    "citation_count": 4100,
+    "paper_type": "method"
+  },
+  {
+    "title": "Improving Passage Re-ranking with Cross-Encoder Supervision",
+    "year": 2021,
+    "abstract": "We address the problem of low precision in first-stage retrieval. We present a cross-encoder re-ranker for top-k passages and evaluate it on open-domain QA benchmarks. Experimental results show better ranking quality but higher latency.",
+    "authors": ["Demo Author D"],
+    "venue": "DemoIR",
+    "citation_count": 900,
+    "paper_type": "method"
+  },
+  {
+    "title": "A Survey of Retrieval-Augmented Text Generation",
+    "year": 2023,
+    "abstract": "This survey reviews retrieval-augmented text generation methods, datasets, and evaluation practices. We analyze indexing, retrieval, re-ranking, and generation modules across task settings. The survey highlights open challenges in grounding, latency, and robustness.",
+    "authors": ["Demo Author E", "Demo Author F"],
+    "venue": "DemoSurvey",
+    "citation_count": 300,
+    "paper_type": "survey"
+  },
+  {
+    "title": "Self-Reflective Retrieval for Hallucination Reduction",
+    "year": 2024,
+    "abstract": "We investigate hallucination reduction in retrieval-augmented generation. We propose a self-reflective retrieval loop that queries additional evidence when confidence is low. Experiments on multi-hop and fact verification datasets show improved factual consistency, however latency remains a challenge.",
+    "authors": ["Demo Author G"],
+    "venue": "DemoNLP",
+    "citation_count": 180,
+    "paper_type": "method"
+  },
+  {
+    "title": "Context Compression for Long-Context Retrieval-Augmented Systems",
+    "year": 2025,
+    "abstract": "We study context overload in long-context retrieval-augmented systems. We present a compression module that filters and summarizes retrieved evidence before generation. Results on long-form QA benchmarks show lower token cost and competitive answer quality, but limitations remain on attribution faithfulness.",
+    "authors": ["Demo Author H"],
+    "venue": "DemoSys",
+    "citation_count": 40,
+    "paper_type": "system"
+  }
+]
